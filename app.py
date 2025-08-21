@@ -1,1 +1,1 @@
-echo "Welcome to my GitHub"
+echo "Welcome to my GitHub."
